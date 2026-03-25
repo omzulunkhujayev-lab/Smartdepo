@@ -1,0 +1,2 @@
+# Smartdepo
+Remontni nazorat qilish
